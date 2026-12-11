@@ -1,9 +1,7 @@
-# Anthropic Fellowship Application: Conceptual Reasoning Track
+# Research Statement: Conceptual Reasoning Track
 
 **Candidate:** Ramkumar Bharathan  
 **GitHub Profile:** [https://github.com/ramtoo-cell](https://github.com/ramtoo-cell)  
-**Target Program:** Anthropic Conceptual Reasoning Fellows (Philosophy, Cognitive Science, Economics, Policy, and Law)  
-**Cohort:** January 2027 (4 Months, San Francisco / Remote-Friendly)  
 
 ---
 
