@@ -38,11 +38,10 @@ ControlTrace is a three-axis evaluation suite and RL-ready environment schema th
 
 | Document | Path | Description |
 | :--- | :--- | :--- |
-| **Research statement** | [`statements/CONCEPTUAL_REASONING_FELLOW_STATEMENT.md`](statements/CONCEPTUAL_REASONING_FELLOW_STATEMENT.md) | Professional skepticism, the PCAOB AS 1105 / ISA 500 evidentiary hierarchy, and minimal-pair RL environments. |
+| **Research statement** | [`statements/RESEARCH_STATEMENT.md`](statements/RESEARCH_STATEMENT.md) | Professional skepticism, the PCAOB AS 1105 / ISA 500 evidentiary hierarchy, and minimal-pair RL environments. |
 | **ControlTrace proposal (PDF)** | [`proposals/Ramkumar_Bharathan_ControlTrace_Proposal_and_Cover_Note.pdf`](proposals/Ramkumar_Bharathan_ControlTrace_Proposal_and_Cover_Note.pdf) | One-page project proposal and cover note. |
 | **Five-discipline verification report** | [`benchmarks/FRONTIER_REASONING_EVALS_REPORT.md`](benchmarks/FRONTIER_REASONING_EVALS_REPORT.md) | Companion report for `frontier-reasoning-bench` across economics, philosophy, cognitive science, policy and law. |
 | **CV (PDF and Markdown)** | [`curriculum_vitae/`](curriculum_vitae/) | Research and evaluation work listed ahead of professional experience, with pilot limits stated plainly. |
-| **Application archive** | [`statements/GREENHOUSE_APPLICATION_ANSWERS.md`](statements/GREENHOUSE_APPLICATION_ANSWERS.md) | Answers prepared for a 2027 research fellowship application, kept for reference. |
 
 ## Companion repositories
 
